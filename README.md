@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0027-remove-element) |
 | [0061-rotate-list](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0061-rotate-list) |
 ## Recursion
 |  |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0027-remove-element) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0136-single-number) |
