@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0013-roman-to-integer) |
+| [0217-contains-duplicate](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 ## Stack
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
