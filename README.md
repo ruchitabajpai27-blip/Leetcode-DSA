@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0414-third-maximum-number) |
+| [0561-array-partition](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0561-array-partition) |
 ## Stack
 |  |
 | ------- |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0414-third-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0503-next-greater-element-ii) |
+| [0561-array-partition](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0561-array-partition) |
 | [0875-koko-eating-bananas](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0875-koko-eating-bananas) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -238,4 +240,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0239-sliding-window-maximum) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0561-array-partition) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
