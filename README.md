@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0061-rotate-list) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0027-remove-element) |
 | [0045-jump-game-ii](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0055-jump-game) |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0055-jump-game) |
 | [0561-array-partition](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0561-array-partition) |
