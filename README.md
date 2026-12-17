@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0071-simplify-path](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0392-is-subsequence) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0144-binary-tree-preorder-traversal) |
