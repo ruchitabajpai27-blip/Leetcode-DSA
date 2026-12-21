@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0383-ransom-note](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 ## Math
 |  |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0392-is-subsequence) |
 ## Linked List
 |  |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0383-ransom-note) |
 ## Quickselect
 |  |
 | ------- |
