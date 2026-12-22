@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0061-rotate-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 ## Two Pointers
 |  |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0061-rotate-list) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0125-valid-palindrome](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0202-happy-number) |
