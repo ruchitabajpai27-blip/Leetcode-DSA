@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0146-lru-cache](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0242-valid-anagram) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0092-reverse-linked-list-ii](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0092-reverse-linked-list-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0146-lru-cache](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0146-lru-cache) |
 ## Two Pointers
 |  |
 | ------- |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0155-min-stack) |
 ## Array
 |  |
@@ -311,4 +314,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
