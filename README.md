@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0138-copy-list-with-random-pointer](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0138-copy-list-with-random-pointer) |
 | [0146-lru-cache](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0217-contains-duplicate) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0092-reverse-linked-list-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0138-copy-list-with-random-pointer](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0138-copy-list-with-random-pointer) |
 | [0146-lru-cache](https://github.com/ruchitabajpai27-blip/Leetcode-DSA/tree/master/0146-lru-cache) |
 ## Two Pointers
 |  |
